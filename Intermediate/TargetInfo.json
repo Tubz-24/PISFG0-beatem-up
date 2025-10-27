@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "PISFG0Assignment",
+			"Path": "..\\Source\\PISFG0Assignment.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "PISFG0AssignmentEditor",
+			"Path": "..\\Source\\PISFG0AssignmentEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\PISFG0Assignment.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\PISFG0Assignment.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\PISFG0AssignmentEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\PISFG0Assignment">
+      <UniqueIdentifier>{7CD0B66A-007F-334B-BC2C-D5B48C0A67BB}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\PISFG0Assignment\PISFG0Assignment.Build.cs">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\PISFG0Assignment.cpp">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\PISFG0Assignment.h">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\PISFG0AssignmentCharacter.cpp">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\PISFG0AssignmentCharacter.h">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\PISFG0AssignmentGameMode.cpp">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\PISFG0AssignmentGameMode.h">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\PISFG0AssignmentPlayerController.cpp">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\PISFG0AssignmentPlayerController.h">
+      <Filter>Source\PISFG0Assignment</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Private">
+      <UniqueIdentifier>{EAF1A293-538E-3F03-8039-98065B4CA62C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Private\PlayerCharacter.cpp">
+      <Filter>Source\PISFG0Assignment\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Private\PlayerCharacter.h">
+      <Filter>Source\PISFG0Assignment\Private</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Variant_Combat">
+      <UniqueIdentifier>{ADEC5528-6C21-33EF-867E-F43391B80980}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AnimNotify_CheckCombo.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatActivatable.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatActivatable.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatActivationVolume.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatActivationVolume.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatAttacker.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatAttacker.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatCheckpointVolume.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatCheckpointVolume.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatDamageable.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatDamageable.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatDamageableBox.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatDamageableBox.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatDummy.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatDummy.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatLavaFloor.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatLavaFloor.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatLifeBar.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatLifeBar.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Variant_Combat\AI">
+      <UniqueIdentifier>{F903C50D-0958-3D4B-8D61-B2415ABC1294}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\PISFG0Assignment\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Variant_Platforming">
+      <UniqueIdentifier>{2DE1F12E-208D-3A20-B1E8-C52A0D14C7B0}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Platforming\AnimNotify_EndDash.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Platforming\AnimNotify_EndDash.h">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\PISFG0Assignment\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Variant_SideScrolling">
+      <UniqueIdentifier>{A8B88592-0293-3B38-BC76-5DBBAA21627B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingCPP.Build.cs">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingInteractable.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingInteractable.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingUI.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\SideScrollingUI.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{02D50065-32F2-3C71-999D-795071BB3B81}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\PISFG0Assignment\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{124A561D-EB0E-3EBB-8AB4-F68714750CED}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PISFG0Assignment\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\PISFG0Assignment\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
